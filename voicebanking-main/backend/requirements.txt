@@ -1,0 +1,11 @@
+
+fastapi
+uvicorn
+pydantic
+python-multipart
+pillow
+pytesseract
+pypdf
+pypdfium2
+reportlab
+azure-cognitiveservices-speech
